@@ -1,0 +1,21 @@
+body{
+  margin: 0;
+  padding: 0;
+}
+h1 {
+  font-weight: 700;
+  font-size: 2rem;
+  margin : 10px ;
+  margin-bottom: 25px;
+
+}
+.item-container{
+  text-align: left;
+}
+.kg-row{
+  margin-bottom: 10px;
+  
+}
+.kg-button{
+  min-width: 80px;
+}
