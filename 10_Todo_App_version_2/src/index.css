@@ -1,0 +1,15 @@
+body{
+  margin: 0;
+  padding: 0;
+}
+
+.item-container{
+  text-align: left;
+}
+.kg-row{
+  margin-bottom: 10px;
+  
+}
+.kg-button{
+  min-width: 80px;
+}
